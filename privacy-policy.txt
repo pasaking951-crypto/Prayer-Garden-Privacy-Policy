@@ -1,21 +1,25 @@
-# Privacy Policy for Prayer Garden
+Privacy Policy for Prayer Garden
 
-Prayer Garden is developed and published by Bekir Yasin Kökcü. This Privacy Policy explains how we handle your information when you use the app.
+Prayer Garden is developed and published by Bekir Yasin Kökcü.
 
-## Information We Collect
-Prayer Garden may collect limited personal or usage information necessary to provide a better experience.
+Data Collection
 
-We may use analytics services (such as Firebase Analytics) to understand how users interact with the app.
+Prayer Garden does not collect, store, process, or share any personal data or user information.
 
-This app displays ads, which may use anonymous identifiers for ad personalization.
+The app works completely offline and does not require user registration or account creation.
 
-## How We Use Information
-We use any collected data solely to improve app functionality and user experience. Data is not shared with third parties unless required by law.
+No analytics services, tracking tools, or advertising networks are used in the current version of the app.
 
-## Your Rights
-You can contact us at byk.studios07@gmail.com to request deletion of your data or ask questions about this policy.
+Third-Party Services
 
-## Changes to This Policy
-This policy may be updated occasionally. We recommend checking this page periodically for changes.
+Prayer Garden does not use any third-party services that collect user data.
 
-_Last updated: 17.1.2026_
+Children’s Privacy
+
+Prayer Garden does not knowingly collect any information from children or any users.
+
+Changes to This Policy
+
+If the app’s functionality changes in the future (for example, by adding optional features such as advertising or analytics), this Privacy Policy will be updated accordingly.
+
+Last updated: 22.02.2026
