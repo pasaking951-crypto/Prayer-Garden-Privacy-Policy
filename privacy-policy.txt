@@ -2,21 +2,41 @@ Privacy Policy for Prayer Garden
 
 Developer: Bekir Yasin Kökcü
 
-Data Collection
-Prayer Garden does not collect, store, process, or share any personal data or user information.
-The app works offline and does not require user registration or account creation.
-No analytics services or tracking tools are used in the current version of the app.
+Last updated: 17.07.2026
 
-Advertising
-Prayer Garden displays ads using Google AdMob.
+Data Collection
+
+Prayer Garden does not require users to create an account or provide personal information.
+
+The app may collect certain technical and usage information through third-party services used in the application. These services may automatically collect information such as device information, app usage data, diagnostics, and identifiers required for providing their services.
 
 Third-Party Services
-Prayer Garden does not use any third-party services that collect user data beyond the ads mentioned above.
 
-Children’s Privacy
-Prayer Garden does not knowingly collect any information from children or any users.
+Prayer Garden uses the following third-party services:
 
-Changes to This Policy
-If the app’s functionality changes in the future (for example, by adding new features or analytics), this Privacy Policy will be updated accordingly.
+Google Firebase Analytics
 
-Last updated: 24.02.2026
+Firebase Analytics is used to understand app usage and improve the application experience. Firebase may collect information such as app interactions, device information, and usage statistics.
+
+Firebase Cloud Messaging
+
+Firebase Cloud Messaging (FCM) is used to provide push notifications. FCM may process device identifiers (such as notification tokens) required to deliver notifications.
+
+Google AdMob
+
+Prayer Garden displays advertisements using Google AdMob. AdMob may collect and use information such as device identifiers and advertising-related data to provide and improve advertisements.
+
+For more information about Google's privacy practices, please visit:
+https://policies.google.com/privacy
+
+Children's Privacy
+
+Prayer Garden is not intended to knowingly collect personal information from children. The app does not require users to provide personal information.
+
+Data Security
+
+We use reasonable measures to protect information processed through the services used by the application. However, no method of electronic transmission or storage is completely secure.
+
+Changes to This Privacy Policy
+
+This Privacy Policy may be updated from time to time if the functionality of the app or the services used changes. Any updates will be reflected on this page.
